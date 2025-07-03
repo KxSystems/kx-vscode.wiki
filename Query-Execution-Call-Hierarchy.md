@@ -1,6 +1,8 @@
-## .q
+## Files of Interest
 
-### Actions
+### .q
+
+#### Actions
 
 - Execute Entire File
 - Execute Current Selection
@@ -9,33 +11,35 @@
 
 Runs on [workspaceCommand.runActiveEditor()](https://github.com/KxSystems/kx-vscode/wiki/Top-Level-Error-Handling-and-User-Notification-Functions#1-workspacecommandrunactiveeditor)
 
-## .py
+### .py
 
-### Actions
+#### Actions
 
 - Execute Entire File
 - Execute Current Selection
 
 Runs on [workspaceCommand.runActiveEditor()](https://github.com/KxSystems/kx-vscode/wiki/Top-Level-Error-Handling-and-User-Notification-Functions#1-workspacecommandrunactiveeditor)
 
-## .sql
+### .sql
 
-### Actions
+#### Actions
 
 - Execute Entire File
 - Populate Scratchpad
 
 Runs on [workspaceCommand.runActiveEditor()](https://github.com/KxSystems/kx-vscode/wiki/Top-Level-Error-Handling-and-User-Notification-Functions#1-workspacecommandrunactiveeditor)
 
-## .kxnb
+### .kxnb
 
-### Actions
+#### Actions
 
 - Run code block(s)
 
 Runs on [notebookController.execute()](https://github.com/KxSystems/kx-vscode/wiki/Top-Level-Error-Handling-and-User-Notification-Functions#2-notebookcontrollerexecute)
 
-## .kdb.json
+### .kdb.json
+
+#### Actions
 
 - Run
 - Populate Scratchpad
@@ -43,15 +47,15 @@ Runs on [notebookController.execute()](https://github.com/KxSystems/kx-vscode/wi
 
 Runs on [dataSourceEditorProvider.webview.onDidReceiveMessage()](https://github.com/KxSystems/kx-vscode/wiki/Top-Level-Error-Handling-and-User-Notification-Functions#3-datasourceeditorproviderwebviewondidreceivemessage)
 
-## .kdb.q
+### .kdb.q
 
-Same as .q
+Same as [.q](https://github.com/KxSystems/kx-vscode/wiki/Query-Execution-Call-Hierarchy#q)
 
-## .kdb.py
+### .kdb.py
 
-Same as .py
+Same as [.py](https://github.com/KxSystems/kx-vscode/wiki/Query-Execution-Call-Hierarchy#py)
 
-## .quke
+### .quke
 
 No actions.
 
