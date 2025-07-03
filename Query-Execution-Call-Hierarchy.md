@@ -7,7 +7,7 @@
 - Execute Current Block
 - Populate Scratchpad
 
-Runs on workspaceCommand.runActiveEditor()
+Runs on [workspaceCommand.runActiveEditor()](https://github.com/KxSystems/kx-vscode/wiki/Top-Level-Error-Handling-and-User-Notification-Functions#1-workspacecommandrunactiveeditor)
 
 ## .py
 
@@ -16,7 +16,7 @@ Runs on workspaceCommand.runActiveEditor()
 - Execute Entire File
 - Execute Current Selection
 
-Runs on workspaceCommand.runActiveEditor()
+Runs on [workspaceCommand.runActiveEditor()](https://github.com/KxSystems/kx-vscode/wiki/Top-Level-Error-Handling-and-User-Notification-Functions#1-workspacecommandrunactiveeditor)
 
 ## .sql
 
@@ -25,7 +25,7 @@ Runs on workspaceCommand.runActiveEditor()
 - Execute Entire File
 - Populate Scratchpad
 
-Runs on workspaceCommand.runActiveEditor()
+Runs on [workspaceCommand.runActiveEditor()](https://github.com/KxSystems/kx-vscode/wiki/Top-Level-Error-Handling-and-User-Notification-Functions#1-workspacecommandrunactiveeditor)
 
 ## .kxnb
 
@@ -33,7 +33,7 @@ Runs on workspaceCommand.runActiveEditor()
 
 - Run code block(s)
 
-Runs on notebookController.execute()
+Runs on [notebookController.execute()](https://github.com/KxSystems/kx-vscode/wiki/Top-Level-Error-Handling-and-User-Notification-Functions#2-notebookcontrollerexecute)
 
 ## .kdb.json
 
@@ -41,7 +41,7 @@ Runs on notebookController.execute()
 - Populate Scratchpad
 - Refresh Meta
 
-Runs on dataSourceEditorProvider.webview.onDidReceiveMessage()
+Runs on [dataSourceEditorProvider.webview.onDidReceiveMessage()](https://github.com/KxSystems/kx-vscode/wiki/Top-Level-Error-Handling-and-User-Notification-Functions#3-datasourceeditorproviderwebviewondidreceivemessage)
 
 ## .kdb.q
 
@@ -55,7 +55,7 @@ Same as .py
 
 No actions.
 
-## KX Connections
+## Connections Explorer
 
 - serverCommand.refreshGetMeta()
 - serverCommand.resetScratchpad()
