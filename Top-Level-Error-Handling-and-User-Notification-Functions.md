@@ -1,3 +1,5 @@
+User visible notifications regarding query executions should be handled on the following functions. Call hierarchy below those functions should only use DEBUG level notifications.
+
 ## workspaceCommand.runActiveEditor()
 
 - serverCommand.runQuery() (1)
