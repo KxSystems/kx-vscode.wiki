@@ -1,4 +1,4 @@
-Welcome to the kx-vscode wiki!
+Welcome to the developer kx-vscode wiki!
 
 ## Developer Notes
 
