@@ -15,3 +15,4 @@
 | SHIFT | RIGHT     | Move cursor right      |
 | SHIFT | UP        | Move cursor up         |
 | SHIFT | DOWN      | Move cursor down       |
+| CTRL  | P         | Paste code             |
