@@ -1,4 +1,4 @@
-## Keyboard Shortcuts
+## Keyboard Shortcuts
 
 | MOD   | KEY       | ACTION                 |
 | ----- | --------- | ---------------------- |
