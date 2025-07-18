@@ -16,3 +16,4 @@
 | SHIFT | UP        | Move cursor up         |
 | SHIFT | DOWN      | Move cursor down       |
 | CTRL  | P         | Paste code             |
+| CTRL  | C         | Stop execution         |
