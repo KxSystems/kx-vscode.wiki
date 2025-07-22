@@ -2,6 +2,7 @@ Welcome to the kx-vscode developer wiki!
 
 ## Developer Notes
 
+- [Sample KX Notebooks](https://github.com/KxSystems/kx-vscode/wiki/Sample-KX-Notebooks)
 - [REPL](https://github.com/KxSystems/kx-vscode/wiki/REPL)
 - [Debugging Extension Tests](https://github.com/KxSystems/kx-vscode/wiki/Debugging-Extension-Tests)
 - [UI Tests](https://github.com/KxSystems/kx-vscode/wiki/UI-Tests)
