@@ -1,4 +1,4 @@
-| File Name                                                                                               | Description                                                                  |
+| Notebook                                                                                                | Description                                                                  |
 | ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | [pip.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/pip.kxnb)                   | Display installed Python packages that can be used on target connection.     |
 | [pykx.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/pykx.kxnb)                 | Shows executing Python code on DAP and importing into scratchpad.            |
