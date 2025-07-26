@@ -1,11 +1,11 @@
-| Notebook                                                                                                | Description                                                                  |
-| ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| [pip.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/pip.kxnb)                   | Display installed Python packages that can be used on target connection.     |
-| [pykx.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/pykx.kxnb)                 | Shows executing Python code on DAP and importing into scratchpad.            |
-| [sampling.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/sampling.kxnb)         | Shows preventing display of large amount of data.                            |
-| [ggplot.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/ggplot.kxnb)             | Several gg plot examples. Works only on gg plot enabled kdb+ connection.     |
-| [matplotlib.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/matplotlib.kxnb)     | Shows mixing q and Python with PyKX, prepare data in q and plot with Python. |
-| [scikit-learn.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/scikit-learn.kxnb) | Directly taken from scikit web site. Shows outputting Python variables.      |
-| [import.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/import.kxnb)             | Shows executing on DAP targets and importing into scratchpad.                |
-| [sql.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/sql.kxnb)                   | Shows executing plain SQL query and importing into scratchpad.               |
-| [snippets.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/snippets.kxnb)         | Shows some basic q structures.                                               |
+| Notebook                                                                                                | Description                                                                  | Works on IE           |
+| ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | --------------------- |
+| [pip.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/pip.kxnb)                   | Display installed Python packages that can be used on target connection.     | <ul><li>[x]</li></ul> |
+| [pykx.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/pykx.kxnb)                 | Shows executing Python code on DAP and importing into scratchpad.            | <ul><li>[x]</li></ul> |
+| [sampling.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/sampling.kxnb)         | Shows preventing display of large amount of data.                            | <ul><li>[x]</li></ul> |
+| [ggplot.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/ggplot.kxnb)             | Several gg plot examples. Works only on gg plot enabled kdb+ connection.     | <ul><li>[ ]</li></ul> |
+| [matplotlib.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/matplotlib.kxnb)     | Shows mixing q and Python with PyKX, prepare data in q and plot with Python. | <ul><li>[x]</li></ul> |
+| [scikit-learn.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/scikit-learn.kxnb) | Directly taken from scikit web site. Shows outputting Python variables.      | <ul><li>[x]</li></ul> |
+| [import.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/import.kxnb)             | Shows executing on DAP targets and importing into scratchpad.                | <ul><li>[x]</li></ul> |
+| [sql.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/sql.kxnb)                   | Shows executing plain SQL query and importing into scratchpad.               | <ul><li>[x]</li></ul> |
+| [snippets.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/snippets.kxnb)         | Shows some basic q structures.                                               | <ul><li>[x]</li></ul> |
