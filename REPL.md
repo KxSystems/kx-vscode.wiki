@@ -16,4 +16,4 @@
 | SHIFT | UP        | Move cursor up         |
 | SHIFT | DOWN      | Move cursor down       |
 | CMD   | V         | Paste code             |
-| CTRL  | C         | Stop execution         |
+| CTRL  | C         | Stop execution (Restarts q on Windows)|
