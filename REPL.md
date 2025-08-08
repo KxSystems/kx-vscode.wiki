@@ -16,4 +16,5 @@
 | SHIFT | UP        | Move cursor up         |
 | SHIFT | DOWN      | Move cursor down       |
 | CMD   | V         | Paste code             |
-| CTRL  | C         | Stop execution (Restarts q on Windows)|
+| CTRL  | C         | Stop execution (Restarts REPL on Windows)|
+| CTRL  | D         | Restarts REPL |
