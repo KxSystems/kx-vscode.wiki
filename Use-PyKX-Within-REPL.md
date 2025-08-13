@@ -2,7 +2,7 @@
 
 1. Install KDB-X from [KX Trial Options](https://kx.com/trial-options/).
 2. Install [kdb](https://marketplace.visualstudio.com/items?itemName=KX.kdb) and [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) extensions in VS Code.
-3. Create or open a a workspace folder in VS Code.
+3. Create or open a workspace folder in VS Code.
 4. Create or select a Virtual Python Environment through command palette:
 
 <img width="604" height="59" alt="image" src="https://github.com/user-attachments/assets/a0f4d968-09d8-44b5-92bd-d05ca592426c" />
@@ -10,6 +10,9 @@
 5. Start KX REPL:
 
 <img width="604" height="59" alt="image" src="https://github.com/user-attachments/assets/2d7fb9fb-1fd2-4b0a-bf59-8636c48ad1b7" />
+
+<img width="700" height="242" alt="image" src="https://github.com/user-attachments/assets/0f8a319c-c3ef-4bc4-9e31-8f87ffb1b09f" />
+
 
 6. Install PyKX in target environment through REPL:
 
