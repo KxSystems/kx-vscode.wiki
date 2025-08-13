@@ -13,7 +13,7 @@
 
 <img width="700" height="242" alt="image" src="https://github.com/user-attachments/assets/0f8a319c-c3ef-4bc4-9e31-8f87ffb1b09f" />
 
-Selected environment will be detected and the name will be prefixed to `q)` prompt.
+Selected environment's name should be prefixed to `q)` prompt.
 
 6. Install PyKX in target environment through REPL:
 
