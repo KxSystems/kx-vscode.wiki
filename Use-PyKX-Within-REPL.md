@@ -31,4 +31,4 @@ Installing `find-libpython`and settings environment variable `PYKX_USE_FIND_LIBP
 \pip install --upgrade find-libpython
 ```
  
-For setting environment variables per workspace folder see [VS Code documentation](https://code.visualstudio.com/docs/python/environments#_environment-variables)
+For setting environment variables per workspace folder see [VS Code documentation](https://code.visualstudio.com/docs/python/environments#_environment-variables).
