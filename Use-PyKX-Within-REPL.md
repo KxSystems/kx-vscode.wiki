@@ -1,0 +1,31 @@
+## Installation Steps
+
+1. Install KDB-X from [KX Trial Options](https://kx.com/trial-options/).
+2. Install [kdb](https://marketplace.visualstudio.com/items?itemName=KX.kdb) and [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) extensions in VS Code.
+3. Create or open a a workspace folder in VS Code.
+4. Create or select a Virtual Python Environment through command palette:
+
+<img width="604" height="59" alt="image" src="https://github.com/user-attachments/assets/a0f4d968-09d8-44b5-92bd-d05ca592426c" />
+
+5. Start KX REPL:
+
+<img width="604" height="59" alt="image" src="https://github.com/user-attachments/assets/2d7fb9fb-1fd2-4b0a-bf59-8636c48ad1b7" />
+
+6. Install PyKX in target environment through REPL:
+
+```
+\pip install --upgrade --pre pykx
+```
+```
+\python -c "import pykx;pykx.install_into_QHOME(to_local_folder='/path/to/.kx')"
+```
+
+### Note
+
+Installing `find-libpython`and settings environment variable `PYKX_USE_FIND_LIBPYTHON="true"`may be required on some systems:
+
+```
+\pip install --upgrade find-libpython
+```
+ 
+For setting environment variables per workspace folder see [VS Code documentation](https://code.visualstudio.com/docs/python/environments#_environment-variables)
