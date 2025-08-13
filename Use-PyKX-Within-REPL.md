@@ -21,7 +21,7 @@ Selected environment's name should be prefixed to `q)` prompt.
 \pip install --upgrade --pre pykx
 ```
 ```
-\python -c "import pykx;pykx.install_into_QHOME(to_local_folder='/path/to/.kx')"
+\python -c "import pykx;pykx.install_into_QHOME(to_local_folder='$HOME/.kx')"
 ```
 
 `.kx` folder is located in user's home directory by default.
