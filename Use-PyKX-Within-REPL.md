@@ -3,7 +3,7 @@
 1. Install KDB-X from [KX Trial Options](https://kx.com/trial-options/).
 2. Install [kdb](https://marketplace.visualstudio.com/items?itemName=KX.kdb) and [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) extensions in VS Code.
 3. Create or open a workspace folder in VS Code.
-4. Create or select a Virtual Python Environment through command palette:
+4. Create or select a `Virtual Environment (venv)` through command palette:
 
 <img width="604" height="59" alt="image" src="https://github.com/user-attachments/assets/a0f4d968-09d8-44b5-92bd-d05ca592426c" />
 
