@@ -26,6 +26,8 @@ Selected environment's name should be prefixed to `q)` prompt. If not delete REP
 \python -c "import pykx;pykx.install_into_QHOME(to_local_folder='$HOME/.kx')"
 ```
 
+This step can be carried out in a VS Code terminal as well.
+
 `.kx` folder is located in user's home directory by default.
 
 7. Test your installation:
