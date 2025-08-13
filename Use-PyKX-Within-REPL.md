@@ -13,7 +13,6 @@
 
 <img width="700" height="242" alt="image" src="https://github.com/user-attachments/assets/0f8a319c-c3ef-4bc4-9e31-8f87ffb1b09f" />
 
-
 6. Install PyKX in target environment through REPL:
 
 ```
@@ -22,6 +21,8 @@
 ```
 \python -c "import pykx;pykx.install_into_QHOME(to_local_folder='/path/to/.kx')"
 ```
+
+`.kx` folder is located in user's home directory by default.
 
 ### Note
 
