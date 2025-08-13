@@ -26,6 +26,12 @@ Selected environment's name should be prefixed to `q)` prompt.
 
 `.kx` folder is located in user's home directory by default.
 
+7. Test your installation:
+
+```
+\l pykx.q
+```
+
 ### Notes
 
 Installing `find-libpython`and settings environment variable `PYKX_USE_FIND_LIBPYTHON="true"`may be required on some systems:
