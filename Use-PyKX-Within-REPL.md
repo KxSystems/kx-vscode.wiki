@@ -13,6 +13,8 @@
 
 <img width="700" height="242" alt="image" src="https://github.com/user-attachments/assets/0f8a319c-c3ef-4bc4-9e31-8f87ffb1b09f" />
 
+If workspace `venv` is detected the name of the `venv` is prefixed to `q)` prompt.
+
 6. Install PyKX in target environment through REPL:
 
 ```
