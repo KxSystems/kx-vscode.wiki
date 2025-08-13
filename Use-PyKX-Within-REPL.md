@@ -24,7 +24,7 @@
 
 `.kx` folder is located in user's home directory by default.
 
-### Note
+### Notes
 
 Installing `find-libpython`and settings environment variable `PYKX_USE_FIND_LIBPYTHON="true"`may be required on some systems:
 
