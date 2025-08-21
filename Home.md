@@ -2,6 +2,7 @@ Welcome to the kx-vscode developer wiki!
 
 ## Developer Notes
 
+- [PyKX in REPL](https://github.com/KxSystems/kx-vscode/wiki/Use-PyKX-Within-REPL)
 - [Sample KX Notebooks](https://github.com/KxSystems/kx-vscode/wiki/Sample-KX-Notebooks)
 - [REPL](https://github.com/KxSystems/kx-vscode/wiki/REPL)
 - [Debugging Extension Tests](https://github.com/KxSystems/kx-vscode/wiki/Debugging-Extension-Tests)
