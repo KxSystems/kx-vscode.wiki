@@ -9,3 +9,4 @@
 | [import.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/import.kxnb)             | Shows executing on DAP targets and importing into scratchpad.                |      ✓      |               |
 | [sql.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/sql.kxnb)                   | Shows executing plain SQL query and importing into scratchpad.               |      ✓      |               |
 | [snippets.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/snippets.kxnb)         | Shows some basic q structures.                                               |      ✓      |       ✓       |
+| [guess.kxnb](https://github.com/KxSystems/kx-vscode/releases/download/v1.12.0/guess.kxnb)               | Shows console input.                                                         |             |       ✓       |
