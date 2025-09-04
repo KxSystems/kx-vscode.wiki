@@ -9,7 +9,7 @@ When `QHOME` is set through operating system, `QHOME` will always be used instea
 
 `kdb.qHomeDirectory` setting is in `machine-overridable` scope which means it can be set differently per remote machine or per workspace (`.vscode/settings.json`). Settings for remote machine can be accessed with the following command:
 
-<img width="617" height="69" alt="image" src="https://github.com/user-attachments/assets/1ff49b91-5490-4028-97a9-0d071c5fa239" />
+<img width="617" height="115" alt="image" src="https://github.com/user-attachments/assets/0d032c0e-65cb-4462-8596-382e0e8901a3" />
 
 If not set on a remote machine, user settings take precedence. For more information see VS Code [documentaion](https://code.visualstudio.com/docs/configure/settings#_settings-precedence).
 
