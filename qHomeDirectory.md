@@ -13,7 +13,7 @@ Settings for remote machine can be accessed with the following command after the
 
 <img width="617" height="115" alt="image" src="https://github.com/user-attachments/assets/0d032c0e-65cb-4462-8596-382e0e8901a3" />
 
-If not set on a remote machine, user settings take precedence. For more information see VS Code [documentaion](https://code.visualstudio.com/docs/configure/settings#_settings-precedence).
+If not set on a remote machine, user settings take precedence. For more information see VS Code [documentation](https://code.visualstudio.com/docs/configure/settings#_settings-precedence).
 
 For REPL, a workspace `.env` file can also be used to set `QHOME` environment variable.
 
