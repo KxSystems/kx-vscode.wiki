@@ -15,4 +15,4 @@ Settings for remote machine can be accessed with the following command after the
 
 If not set on a remote machine, user settings take precedence. For more information see VS Code [documentation](https://code.visualstudio.com/docs/configure/settings#_settings-precedence).
 
-For REPL, a workspace `.env` file can also be used to set `QHOME` environment variable. If neither `QHOME` nor `qHomeDirectory` is set in any scope, path is searched for a KDB-X installation.
+For REPL, a workspace `.env` file can also be used to set `QHOME` environment variable and if neither `QHOME` nor `qHomeDirectory` is set in any scope, path is searched for a KDB-X installation.
