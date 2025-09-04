@@ -7,7 +7,7 @@ to locate the q executable.
 
 When `QHOME` is set through operating system, `QHOME` will always be used instead of `kdb.qHomeDirectory` for both use cases. 
 
-`kdb.qHomeDirectory` setting is in `machine-overridable` scope which means it can be set differently per remote machine or per workspace. Settings for remote machine can be accessed with the following command:
+`kdb.qHomeDirectory` setting is in `machine-overridable` scope which means it can be set differently per remote machine or per workspace (`.vscode/settings.json`). Settings for remote machine can be accessed with the following command:
 
 <img width="617" height="69" alt="image" src="https://github.com/user-attachments/assets/1ff49b91-5490-4028-97a9-0d071c5fa239" />
 
