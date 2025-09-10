@@ -29,7 +29,7 @@ python -c "import pykx;pykx.install_into_QHOME(to_local_folder='$HOME/.kx')"
 
 ### Note
 
-Installing `find-libpython`and settings environment variable `PYKX_USE_FIND_LIBPYTHON="true"`may be required on some systems:
+Installing `find-libpython` and setting environment variable `PYKX_USE_FIND_LIBPYTHON="true"`may be required on some systems:
 
 ```
 pip install --upgrade find-libpython
