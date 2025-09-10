@@ -11,6 +11,6 @@ Settings for remote machine can be accessed with the following command after the
 
 <img width="617" height="115" alt="image" src="https://github.com/user-attachments/assets/0d032c0e-65cb-4462-8596-382e0e8901a3" />
 
-If not set on a remote machine, user settings take precedence (It can be set to an empty string to prevent overriding but user settings). For more information see VS Code [documentation](https://code.visualstudio.com/docs/configure/settings#_settings-precedence).
+If not set on a remote machine, user settings take precedence (It can be set to an empty string in remote settings to prevent overriding with user settings). For more information see VS Code [documentation](https://code.visualstudio.com/docs/configure/settings#_settings-precedence).
 
 For REPL, a workspace `.env` [file](https://code.visualstudio.com/docs/python/environments#_environment-variables) can also be used to set `QHOME` environment variable and if neither `QHOME` nor `qHomeDirectory` is set in any scope, path is searched for a KDB-X installation.
