@@ -27,7 +27,7 @@ python -c "import pykx;pykx.install_into_QHOME(to_local_folder='$HOME/.kx')"
 <img width="700" height="242" alt="image" src="https://github.com/user-attachments/assets/0f8a319c-c3ef-4bc4-9e31-8f87ffb1b09f" />
 
 
-### Notes
+### Note
 
 Installing `find-libpython`and settings environment variable `PYKX_USE_FIND_LIBPYTHON="true"`may be required on some systems:
 
