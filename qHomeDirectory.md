@@ -1,7 +1,7 @@
 `QHOME` environment variable and `kdb.qHomeDirectory` setting are identical from the viewpoint of VS Code and they are used to locate the q executable for:
 
 - REPL
-- Bundled q connections
+- Bundled q connection
 
 When `QHOME` is set through operating system, `QHOME` will always be used instead of `kdb.qHomeDirectory` for both use cases. 
 
