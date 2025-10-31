@@ -2,6 +2,7 @@ Welcome to the kx-vscode developer wiki!
 
 ## Developer Notes
 
+- [Supported Execution Types](https://github.com/KxSystems/kx-vscode/wiki/Supported-Execution-Types)
 - [qHomeDirectory](https://github.com/KxSystems/kx-vscode/wiki/qHomeDirectory)
 - [PyKX in REPL](https://github.com/KxSystems/kx-vscode/wiki/Use-PyKX-Within-REPL)
 - [Sample KX Notebooks](https://github.com/KxSystems/kx-vscode/wiki/Sample-KX-Notebooks)
