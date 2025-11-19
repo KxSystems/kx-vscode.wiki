@@ -37,4 +37,4 @@ pip install --upgrade find-libpython
 
 For per workspace environment variables see [VS Code](https://code.visualstudio.com/docs/python/environments#_environment-variables) documentation.
 
-For more information see [KDB-X](https://code.kx.com/kdb-x) and [PyKX](https://code.kx.com/kdb-x/get_started/kdb-x-python-install.html) documentation.
+For more information see [KDB-X](https://code.kx.com/kdb-x) and [PyKX](https://code.kx.com/kdb-x/get_started/kdb-x-python-install.html#make-kdb-x-python-available-within-kdb-x) documentation.
