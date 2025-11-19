@@ -1,9 +1,9 @@
-| Type       | REPL | kdb+ | IE Scratchpad | IE Q/SQL | IE API | IE UDA | IE Populate SP |
-| :---------- | :--: | :--: | :-----------: | :------: | :----: | :----: | :------------: |
-| q file     |  ✓   |  ✓   |       ✓       |    ✓     |        |        |       ✓        |
-| py file    |  ✓   |  ✓   |       ✓       |    ✓     |        |        |       ✓        |
-| sql file   |  ✓   |      |               |    ✓     |        |        |       ✓        |
-| q cell     |  ✓   |  ✓   |       ✓       |    ✓     |        |        |       ✓        |
-| py cell    |  ✓   |  ✓   |       ✓       |    ✓     |        |        |       ✓        |
-| sql cell   |  ✓   |      |               |    ✓     |        |        |       ✓        |
-| datasource |      |      |               |    ✓     |   ✓    |   ✓    |       ✓        |
+| Type       | REPL | KDB-X | IE Scratchpad | IE Q/SQL | IE API | IE UDA | IE Populate SP |
+| :--------- | :--: | :---: | :-----------: | :------: | :----: | :----: | :------------: |
+| File `q`   |  ✓   |   ✓   |       ✓       |    ✓     |        |        |       ✓        |
+| File `py`  |  ✓   |   ✓   |       ✓       |    ✓     |        |        |       ✓        |
+| File `sql` |  ✓   |       |               |    ✓     |        |        |       ✓        |
+| Cell `q`   |  ✓   |   ✓   |       ✓       |    ✓     |        |        |       ✓        |
+| Cell `py`  |  ✓   |   ✓   |       ✓       |    ✓     |        |        |       ✓        |
+| Cell `sql` |  ✓   |       |               |    ✓     |        |        |       ✓        |
+| Datasource |      |       |               |    ✓     |   ✓    |   ✓    |       ✓        |
