@@ -2,7 +2,7 @@
 
 When `QHOME` is set through operating system, `QHOME` will always be used instead of `kdb.qHomeDirectory` for both use cases. 
 
-`kdb.qHomeDirectory` setting is in `machine` scope which means it can be set differently per remote machine. For workspace specific use case, `kdb.qHomeDirectoryWorkspace` which is in `resource` scope should be used in `.vscode/settings.json` and it overrides QHOME as well. 
+`kdb.qHomeDirectory` setting is in `machine` scope which means it can be set differently per remote machine. For workspace specific use case, `kdb.qHomeDirectoryWorkspace` which is in `resource` scope should be used in `.vscode/settings.json` and it overrides `QHOME` as well. 
 
 Settings for remote machine can be accessed with the following command after the remote connection is established:
 
