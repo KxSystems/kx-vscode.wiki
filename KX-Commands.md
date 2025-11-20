@@ -1,7 +1,7 @@
 The following commands are available for the Command Palette:
 
 | Global Commands                     |
-| ----------------------------------- |
+| :---------------------------------- |
 | KX: Welcome to KDB-X                |
 | KX: Install KDB-X                   |
 | KX: Start REPL                      |
