@@ -10,4 +10,4 @@ Settings for remote machine can be accessed with the following command after the
 
 For more information see VS Code [documentation](https://code.visualstudio.com/docs/configure/settings#_settings-precedence).
 
-For REPL, a workspace `.env` [file](https://code.visualstudio.com/docs/python/environments#_environment-variables) can also be used to set `QHOME` environment variable and if neither `QHOME` nor `qHomeDirectory` is set in any scope, path is searched for a KDB-X installation.
+For REPL, a workspace `.env` [file](https://code.visualstudio.com/docs/python/environments#_environment-variables) can also be used to set `QHOME` environment variable and if neither `qHomeDirectoryWorkspace`, `QHOME` nor `qHomeDirectory` is set in any scope, first the default install location `$HOME/.kx` is checked then system path is searched for a KDB-X installation.
