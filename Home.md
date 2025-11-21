@@ -2,7 +2,7 @@ Welcome to the kx-vscode developer wiki!
 
 ## Developer Notes
 
-- [KX Commands](https://github.com/KxSystems/kx-vscode/wiki/KX-Commands)
+- [Cheat Sheet](https://github.com/KxSystems/kx-vscode/wiki/Cheat-Sheet)
 - [Supported Execution Types](https://github.com/KxSystems/kx-vscode/wiki/Supported-Execution-Types)
 - [qHomeDirectory](https://github.com/KxSystems/kx-vscode/wiki/qHomeDirectory)
 - [PyKX in REPL](https://github.com/KxSystems/kx-vscode/wiki/Use-PyKX-Within-REPL)
