@@ -1,6 +1,6 @@
 ## Commands
 
-| Command Palette           |                                     |
+| Command Palette           | Command Palette                     |
 | :------------------------ | ----------------------------------- |
 | KX: Welcome to KDB-X      | KX: Focus on Connections view       |
 | KX: Install KDB-X         | KX: Focus on Datasources view       |
