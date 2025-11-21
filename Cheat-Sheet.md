@@ -77,7 +77,3 @@
 | Datasource |      |      |       |    ✓     |   ✓    |   ✓    |       ✓        |
 
 Note: `REPL` and `My q` requires [PyKX](https://github.com/KxSystems/kx-vscode/wiki/Use-PyKX-Within-REPL) for Python support.
-
-## Examples
-
-Example notebooks are on [wiki](https://github.com/KxSystems/kx-vscode/wiki/Sample-KX-Notebooks).
