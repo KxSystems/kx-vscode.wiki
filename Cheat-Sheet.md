@@ -30,8 +30,8 @@
 | `RETURN`    | Execute command line   | `END`          | Move cursor to end                   |
 | `BACKSPACE` | Delete left of cursor  | `shift`+`←`    | Move cursor left                     |
 | `DEL`       | Delete right of cursor | `shift`+`→`    | Move cursor right                    |
-| `LEFT`      | Move cursor left       | `shift`+`↑`    | Move cursor up                       |
-| `RIGHT`     | Move cursor right      | `shift`+`↓`    | Move cursor down                     |
+| `←`         | Move cursor left       | `shift`+`↑`    | Move cursor up                       |
+| `→`         | Move cursor right      | `shift`+`↓`    | Move cursor down                     |
 | `↑`         | History                | `ctrl`/`⌘`+`V` | Paste code                           |
 | `↓`         | History                | `ctrl`+`C`     | Stop execution (Restarts on Windows) |
 | `HOME`      | Move cursor to start   | `ctrl`+`D`     | Restart REPL                         |
