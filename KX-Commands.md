@@ -6,11 +6,11 @@ The following commands are available for the Command Palette:
 | KX: Install KDB-X                   |
 | KX: Start REPL                      |
 | -                                   |
-| KX: New KX Connection               |
-| KX: New KX Notebook                 |
-| KX: New KX Workbook (q)             |
-| KX: New KX Workbook (Python)        |
-| KX: New KX Datasource               |
+| KX: New Connection               |
+| KX: New Notebook                 |
+| KX: New Workbook (q)             |
+| KX: New Workbook (Python)        |
+| KX: New Datasource               |
 | -                                   |
 | KX: Focus on Connections view       |
 | KX: Focus on Datasources view       |
@@ -20,5 +20,3 @@ The following commands are available for the Command Palette:
 | -                                   |
 | KX: Import connections              |
 | KX: Export connections              |
-| -                                   |
-| KX: Toggle Parameter Cache          |
