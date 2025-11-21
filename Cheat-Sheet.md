@@ -1,25 +1,15 @@
 ## Commands
 
-| Command Palette                     |
-| :---------------------------------- |
-| KX: Welcome to KDB-X                |
-| KX: Install KDB-X                   |
-| KX: Start REPL                      |
-| -                                   |
-| KX: New Connection                  |
-| KX: New Notebook                    |
-| KX: New Workbook (q)                |
-| KX: New Workbook (Python)           |
-| KX: New Datasource                  |
-| -                                   |
-| KX: Focus on Connections view       |
-| KX: Focus on Datasources view       |
-| KX: Focus on Workbooks view         |
-| KX: Focus on Query History view     |
-| KX: Focus on Help and Feedback view |
-| -                                   |
-| KX: Import connections              |
-| KX: Export connections              |
+| Command Palette           |                                     |
+| :------------------------ | ----------------------------------- |
+| KX: Welcome to KDB-X      | KX: Focus on Connections view       |
+| KX: Install KDB-X         | KX: Focus on Datasources view       |
+| KX: Start REPL            | KX: Focus on Workbooks view         |
+| KX: New Connection        | KX: Focus on Query History view     |
+| KX: New Notebook          | KX: Focus on Help and Feedback view |
+| KX: New Workbook (q)      | KX: Import connections              |
+| KX: New Workbook (Python) | KX: Export connections              |
+| KX: New Datasource        |                                     |
 
 ## Keybindings
 
@@ -35,24 +25,24 @@
 
 ### REPL
 
-| MOD   | KEY       | ACTION                                    |
-| ----- | --------- | ----------------------------------------- |
-|       | RETURN    | Execute command line                      |
-|       | BACKSPACE | Delete left of cursor                     |
-|       | DEL       | Delete right of cursor                    |
-|       | LEFT      | Move cursor left                          |
-|       | RIGHT     | Move cursor right                         |
-|       | UP        | History                                   |
-|       | DOWN      | History                                   |
-|       | HOME      | Move cursor to start                      |
-|       | END       | Move cursor to end                        |
-| SHIFT | LEFT      | Move cursor left                          |
-| SHIFT | RIGHT     | Move cursor right                         |
-| SHIFT | UP        | Move cursor up                            |
-| SHIFT | DOWN      | Move cursor down                          |
-| CMD   | V         | Paste code                                |
-| CTRL  | C         | Stop execution (Restarts REPL on Windows) |
-| CTRL  | D         | Restart REPL                              |
+| Shortcut       | Action                                    |
+| -------------- | ----------------------------------------- |
+| `RETURN`       | Execute command line                      |
+| `BACKSPACE`    | Delete left of cursor                     |
+| `DEL`          | Delete right of cursor                    |
+| `LEFT`         | Move cursor left                          |
+| `RIGHT`        | Move cursor right                         |
+| `↑`            | History                                   |
+| `↓`            | History                                   |
+| `HOME`         | Move cursor to start                      |
+| `END`          | Move cursor to end                        |
+| `shift`+`←`    | Move cursor left                          |
+| `shift`+`→`    | Move cursor right                         |
+| `shift`+`UP`   | Move cursor up                            |
+| `shift`+`DOWN` | Move cursor down                          |
+| `ctrl`/`⌘`+`V` | Paste code                                |
+| `ctrl`+`C`     | Stop execution (Restarts REPL on Windows) |
+| `ctrl`+`D`     | Restart REPL                              |
 
 ## Settings
 
