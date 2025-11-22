@@ -35,6 +35,6 @@ Installing `find-libpython` and setting environment variable `PYKX_USE_FIND_LIBP
 pip install --upgrade find-libpython
 ```
 
-For per workspace environment variables, a `.env` file can be add to the root of workspace which contains workspace specific environment variables. For more information see [VS Code](https://code.visualstudio.com/docs/python/environments#_environment-variables) documentation.
+For per workspace environment variables, a `.env` file can be added to the root of the workspace which contains workspace specific environment variables. For more information see [VS Code](https://code.visualstudio.com/docs/python/environments#_environment-variables) documentation.
 
 For more information see [KDB-X](https://code.kx.com/kdb-x) and [PyKX](https://code.kx.com/kdb-x/get_started/kdb-x-python-install.html#make-kdb-x-python-available-within-kdb-x) documentation.
