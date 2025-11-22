@@ -1,15 +1,12 @@
-## Commands
+## Command Palette
 
-| Command Palette           | Command Palette                     |
-| :------------------------ | :---------------------------------- |
-| KX: Welcome to KDB-X      | KX: Focus on Connections view       |
-| KX: Install KDB-X         | KX: Focus on Datasources view       |
-| KX: Start REPL            | KX: Focus on Workbooks view         |
-| KX: New Connection        | KX: Focus on Query History view     |
-| KX: New Notebook          | KX: Focus on Help and Feedback view |
-| KX: New Workbook (q)      | KX: Import connections              |
-| KX: New Workbook (Python) | KX: Export connections              |
-| KX: New Datasource        |                                     |
+| Command                | Command                   | Command                             |
+| :--------------------- | :------------------------ | :---------------------------------- |
+| KX: Welcome to KDB-X   | KX: New Connection        | KX: Focus on Connections view       |
+| KX: Install KDB-X      | KX: New Notebook          | KX: Focus on Datasources view       |
+| KX: Start REPL         | KX: New Workbook (q)      | KX: Focus on Workbooks view         |
+| KX: Import connections | KX: New Workbook (Python) | KX: Focus on Query History view     |
+| KX: Export connections | KX: New Datasource        | KX: Focus on Help and Feedback view |
 
 ## Keybindings
 
@@ -32,9 +29,9 @@
 | `DEL`       | Delete right of cursor | `shift`+`→`    | Move cursor right                 |
 | `←`         | Move cursor left       | `shift`+`↑`    | Move cursor up                    |
 | `→`         | Move cursor right      | `shift`+`↓`    | Move cursor down                  |
-| `↑`         | History                | `ctrl`/`⌘`+`V` | Paste code                        |
-| `↓`         | History                | `ctrl`+`C`     | Stop execution (Reset on Windows) |
-| `HOME`      | Move cursor to start   | `ctrl`+`D`     | Reset                             |
+| `↑`         | History                | `ctrl`/`⌘`+`v` | Paste code                        |
+| `↓`         | History                | `ctrl`+`c`     | Stop execution (Reset on Windows) |
+| `HOME`      | Move cursor to start   | `ctrl`+`d`     | Reset                             |
 
 ## Settings
 
