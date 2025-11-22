@@ -65,4 +65,4 @@
 | Cell `sql` |  ✓   |      |       |    ✓     |        |        |       ✓        |
 | Datasource |      |      |       |    ✓     |   ✓    |   ✓    |       ✓        |
 
-Note: `REPL` and `My q` requires [PyKX](https://github.com/KxSystems/kx-vscode/wiki/Use-PyKX-Within-REPL) for Python support.
+`REPL` and `My q` requires [PyKX](https://github.com/KxSystems/kx-vscode/wiki/Use-PyKX-Within-REPL) for Python support.
