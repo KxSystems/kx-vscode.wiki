@@ -2,7 +2,7 @@ Welcome to the kx-vscode developer wiki!
 
 ## User Notes
 
-- [Reference-Card](https://github.com/KxSystems/kx-vscode/wiki/Reference-Card)
+- [Reference Card](https://github.com/KxSystems/kx-vscode/wiki/Reference-Card)
 - [Sample KX Notebooks](https://github.com/KxSystems/kx-vscode/wiki/Sample-KX-Notebooks)
 
 ## Developer Notes
