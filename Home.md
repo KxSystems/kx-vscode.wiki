@@ -3,6 +3,8 @@ Welcome to the kx-vscode developer wiki!
 ## User Notes
 
 - [Reference Card](https://github.com/KxSystems/kx-vscode/wiki/Reference-Card)
+- [qHomeDirectory](https://github.com/KxSystems/kx-vscode/wiki/qHomeDirectory)
+- [Use PyKX Within REPL](https://github.com/KxSystems/kx-vscode/wiki/Use-PyKX-Within-REPL)
 - [Sample KX Notebooks](https://github.com/KxSystems/kx-vscode/wiki/Sample-KX-Notebooks)
 
 ## Developer Notes
