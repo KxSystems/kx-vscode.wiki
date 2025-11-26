@@ -10,15 +10,16 @@
 
 ## Keybindings
 
-| Command                       | When           | Shortcut                 | MacOS                 |
-| :---------------------------- | :------------- | :----------------------- | :-------------------- |
-| KX: Execute Current Selection | `q` `py` `sql` | `ctrl`+`d`               | `⌘`+`d`               |
-| KX: Execute Current Block     | `q`            | `ctrl`+`shift`+`e`       | `⌘`+`shift`+`e`       |
-| KX: Execute Entire File       | `q` `py` `sql` | `ctrl`+`shift`+`d`       | `⌘`+`shift`+`d`       |
-| KX: Populate Scratchpad       | `q` `py` `sql` | `ctrl`+`shift`+`alt`+`p` | `⌘`+`shift`+`alt`+`p` |
-| KX: Reset Scratchpad          | `q` `py` `sql` | `ctrl`+`shift`+`delete`  | `⌘`+`shift`+`delete`  |
-| KX: Choose Execution Target   | `q` `py` `sql` | `ctrl`+`alt`+`t`         | `⌘`+`alt`+`t`         |
-| KX: Toggle Parameter Cache    | `q`            | `ctrl`+`shift`+`y`       | `⌘`+`shift`+`y`       |
+| Command                       | When                  | Shortcut                 | MacOS                 |
+| :---------------------------- | :-------------------- | :----------------------- | :-------------------- |
+| KX: Execute Current Selection | `q` `py` `sql`        | `ctrl`+`d`               | `⌘`+`d`               |
+| KX: Execute Current Block     | `q`                   | `ctrl`+`shift`+`e`       | `⌘`+`shift`+`e`       |
+| KX: Execute Entire File       | `q` `py` `sql`        | `ctrl`+`shift`+`d`       | `⌘`+`shift`+`d`       |
+| KX: Populate Scratchpad       | `q` `py` `sql`        | `ctrl`+`shift`+`alt`+`p` | `⌘`+`shift`+`alt`+`p` |
+| KX: Reset Scratchpad          | `q` `py` `sql`        | `ctrl`+`shift`+`delete`  | `⌘`+`shift`+`delete`  |
+| KX: Choose Connection         | `q` `py` `sql` `kxnb` |                          |                       |
+| KX: Choose Execution Target   | `q` `py` `sql`        | `ctrl`+`alt`+`t`         | `⌘`+`alt`+`t`         |
+| KX: Toggle Parameter Cache    | `q`                   | `ctrl`+`shift`+`y`       | `⌘`+`shift`+`y`       |
 
 ### REPL
 
