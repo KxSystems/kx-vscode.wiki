@@ -1,6 +1,6 @@
 `QHOME` environment variable and `kdb.qHomeDirectory` setting are identical from the viewpoint of VS Code and they are used to locate the `q` executable for REPL.
 
-When `QHOME` is set through operating system, `QHOME` will always be used instead of `kdb.qHomeDirectory` for both use cases. 
+When `QHOME` is set through operating system, `QHOME` will always be used instead of `kdb.qHomeDirectory`. 
 
 `kdb.qHomeDirectory` setting is in `machine` scope which means it can be set differently per remote machine. For workspace specific use case, `kdb.qHomeDirectoryWorkspace` which is in `resource` scope should be used in `.vscode/settings.json` and it overrides `QHOME` as well and will be used to launch `q` for the specific workspace only. 
 
