@@ -10,7 +10,7 @@ For workspace specific use case, `kdb.qHomeDirectoryWorkspace` which is in `reso
 
 If neither `qHomeDirectoryWorkspace`, `QHOME` nor `qHomeDirectory` is set in any scope, the default `KDB-X` install location `$HOME/.kx` is checked first then system path is searched for a `KDB-X` installation.
 
-## Note
+## Remote Settings
 
 [Settings](https://code.visualstudio.com/docs/configure/settings#_settings-precedence) for remote machine can be accessed with the following command after the remote connection is established:
 
