@@ -35,5 +35,6 @@ python -c "import pykx;pykx.install_into_QHOME(to_local_folder='$HOME/.kx')"
 
 <img width="700" height="242" alt="image" src="https://github.com/user-attachments/assets/0f8a319c-c3ef-4bc4-9e31-8f87ffb1b09f" />
 
+## Documentation
 
 For more information see [VS Code](https://code.visualstudio.com/docs/python/environments#_environment-variables), [KDB-X](https://code.kx.com/kdb-x) and [PyKX](https://code.kx.com/kdb-x/get_started/kdb-x-python-install.html#make-kdb-x-python-available-within-kdb-x) documentation.
