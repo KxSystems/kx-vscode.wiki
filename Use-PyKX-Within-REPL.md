@@ -37,4 +37,4 @@ python -c "import pykx;pykx.install_into_QHOME(to_local_folder='$HOME/.kx')"
 
 ## Documentation
 
-For more information see [VS Code](https://code.visualstudio.com/docs/python/environments#_environment-variables), [KDB-X](https://code.kx.com/kdb-x) and [PyKX](https://code.kx.com/kdb-x/get_started/kdb-x-python-install.html#make-kdb-x-python-available-within-kdb-x) documentation.
+For more information see [KDB-X](https://code.kx.com/kdb-x), [PyKX](https://code.kx.com/kdb-x/get_started/kdb-x-python-install.html#make-kdb-x-python-available-within-kdb-x) and [VS Code](https://code.visualstudio.com/docs/python/environments#_environment-variables) documentation.
