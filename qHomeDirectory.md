@@ -1,4 +1,4 @@
-## Locating q
+## Locating `q`
 
 `QHOME` environment variable and `kdb.qHomeDirectory` setting are identical from the viewpoint of VS Code and they are used to locate the `q` executable for REPL.
 
