@@ -9,6 +9,7 @@ Welcome to the kx-vscode developer wiki!
 
 ## Developer Notes
 
+- [Dependencies](https://github.com/KxSystems/kx-vscode/wiki/Dependencies)
 - [Debugging Extension Tests](https://github.com/KxSystems/kx-vscode/wiki/Debugging-Extension-Tests)
 - [UI Tests](https://github.com/KxSystems/kx-vscode/wiki/UI-Tests)
 - [Log, Telemetry and User Notifications](https://github.com/KxSystems/kx-vscode/wiki/Log,-Telemetry-and-User-Notifications)
