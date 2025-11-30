@@ -40,3 +40,10 @@ Single test files can also be debugged by clicking run button from the editor to
 
 <img width="935" height="247" alt="image" src="https://github.com/user-attachments/assets/f9708542-583b-41d1-a941-97abcb6cb14b" />
 
+## Dependencies
+
+List outdated dependencies:
+
+```sh
+npm exec ncu
+```
