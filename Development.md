@@ -13,7 +13,7 @@ git clone https://github.com/KxSystems/kx-vscode.git
 - [esbuild Problem Matchers](https://marketplace.visualstudio.com/items?itemName=connor4312.esbuild-problem-matchers)
 - [Debug Configuration Launcher](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-launcher)
 
-## NPM Scripts
+## Scripts
 
 | Script        | Description                                 |
 | :------------ | :------------------------------------------ |
