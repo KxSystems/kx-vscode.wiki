@@ -4,7 +4,7 @@
 git clone https://github.com/KxSystems/kx-vscode.git
 ```
 
-## Recommended Extensions
+## Recommended Extensions
 
 - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
