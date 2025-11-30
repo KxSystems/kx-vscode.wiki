@@ -36,4 +36,5 @@ Extension [UI Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/ui) ca
 
 Single test files can also be debugged by clicking run button from the editor toolbar:
 
-<img width="1276" height="226" alt="image" src="https://github.com/user-attachments/assets/26d7af9f-b28a-4f8e-b5aa-136d8daa9013" />
+<img width="935" height="247" alt="image" src="https://github.com/user-attachments/assets/f9708542-583b-41d1-a941-97abcb6cb14b" />
+
