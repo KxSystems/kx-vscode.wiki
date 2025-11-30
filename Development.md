@@ -4,6 +4,15 @@
 git clone https://github.com/KxSystems/kx-vscode.git
 ```
 
+## Recommended Extensions
+
+- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+- [lit-plugin](https://marketplace.visualstudio.com/items?itemName=runem.lit-plugin)
+- [Inline HTML](https://marketplace.visualstudio.com/items?itemName=pushqrdx.inline-html)
+- [esbuild Problem Matchers](https://marketplace.visualstudio.com/items?itemName=connor4312.esbuild-problem-matchers)
+- [Debug Configuration Launcher](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-launcher)
+
 ## Debugging
 
 <img width="356" height="411" alt="image" src="https://github.com/user-attachments/assets/f8f39b88-43a0-44a5-b26a-6a9141a13f47" />
