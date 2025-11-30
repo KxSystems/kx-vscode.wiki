@@ -28,7 +28,7 @@ git clone https://github.com/KxSystems/kx-vscode.git
 ## Debugging
 
 
-Extension [Unit Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/suite) can be debugged by selecting `Extension Tests` target from run and debug tab. Testing will stop at in any breakpoint set in test or source file.
+Extension [Unit Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/suite) can be debugged by selecting `Extension Tests` target from run and debug tab. Testing will stop at any breakpoint set in test or source file.
 
 Extension [UI Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/ui) can be debugged by selecting `Extension UI Tests` target from run and debug tab. 
 
