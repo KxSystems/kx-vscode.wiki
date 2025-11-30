@@ -22,7 +22,7 @@ git clone https://github.com/KxSystems/kx-vscode.git
 | `lint`        | Lint all `ts` files                         |
 | `package`     | Produce `vsix`                              |
 | `test`        | Test all code                               |
-| `coverage`    | Test and prepare coverage reports           |
+| `coverage`    | Test and produce coverage reports           |
 | `ui-test`     | Perform Selenium tests                      |
 
 ## Debugging
