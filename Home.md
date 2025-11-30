@@ -10,7 +10,6 @@ Welcome to the kx-vscode developer wiki!
 ## Developer Notes
 
 - [Development](https://github.com/KxSystems/kx-vscode/wiki/Development)
-- [Dependencies](https://github.com/KxSystems/kx-vscode/wiki/Dependencies)
 - [Log, Telemetry and User Notifications](https://github.com/KxSystems/kx-vscode/wiki/Log,-Telemetry-and-User-Notifications)
 - [Progress Notifications](https://github.com/KxSystems/kx-vscode/wiki/Progress-Notifications)
 - [Query Execution Call Hierarchy](https://github.com/KxSystems/kx-vscode/wiki/Query-Execution-Call-Hierarchy)
