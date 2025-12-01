@@ -20,9 +20,9 @@ git clone https://github.com/KxSystems/kx-vscode.git
 | `format`      | Format all `ts` files                       |
 | `lint`        | Lint all `ts` files                         |
 | `package`     | Produce `vsix`                              |
-| `test`        | Perform unit tests                          |
-| `coverage`    | Perform unit tests and produce coverage reports|
-| `ui-test`     | Perform [UI tests](https://github.com/redhat-developer/vscode-extension-tester)|
+| `test`        | Perform [Unit Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/suite)                          |
+| `coverage`    | Perform Unit Tests and produce coverage reports|
+| `ui-test`     | Perform [UI Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/ui)|
 
 ## Debugging
 
