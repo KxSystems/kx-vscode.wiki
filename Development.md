@@ -35,7 +35,7 @@ Testing will stop at any breakpoint set in test or source file.
 
 <img width="356" height="411" alt="image" src="https://github.com/user-attachments/assets/f8f39b88-43a0-44a5-b26a-6a9141a13f47" />
 
-Single test files can also be debugged by clicking run button from the editor toolbar:
+Single test file can also be debugged by clicking run button from the editor toolbar:
 
 <img width="935" height="247" alt="image" src="https://github.com/user-attachments/assets/f9708542-583b-41d1-a941-97abcb6cb14b" />
 
