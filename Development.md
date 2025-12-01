@@ -29,7 +29,7 @@ git clone https://github.com/KxSystems/kx-vscode.git
 
 Extension [Unit Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/suite) can be debugged by selecting `Extension Tests` target from run and debug tab. 
 
-Extension [UI Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/ui) can be debugged by selecting `Extension UI Tests` target from run and debug tab. 
+Extension [UI Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/ui) can be debugged by selecting `Extension UI Tests` target from run and debug tab. UI Tests uses [Page-Object-APIs](https://github.com/redhat-developer/vscode-extension-tester/wiki/Page-Object-APIs).
 
 Testing will stop at any breakpoint set in test or source file.
 
