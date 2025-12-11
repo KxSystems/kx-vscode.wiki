@@ -9,7 +9,6 @@ git clone https://github.com/KxSystems/kx-vscode.git
 - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 - [lit-plugin](https://marketplace.visualstudio.com/items?itemName=runem.lit-plugin)
-- [esbuild Problem Matchers](https://marketplace.visualstudio.com/items?itemName=connor4312.esbuild-problem-matchers)
 - [Debug Configuration Launcher](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-launcher)
 
 ## Scripts
