@@ -39,6 +39,10 @@ Single test file can also be debugged by clicking run button from the editor too
 
 <img width="935" height="247" alt="image" src="https://github.com/user-attachments/assets/f9708542-583b-41d1-a941-97abcb6cb14b" />
 
+## q Testing
+
+For q testing to work, a local PyKX enabled KDB+ 4.1 installation is needed and q executable should be in system path.
+
 ## Restart Extension Host
 
 `ctrl`/`⌘`+`r` will restart extension host.
