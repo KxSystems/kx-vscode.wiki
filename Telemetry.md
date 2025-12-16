@@ -14,6 +14,7 @@
 | Run.Cell.repl.q                |                                      |
 | Run.Cell.repl.py               |                                      |
 | Run.Cell.repl.sql              |                                      |
+|                                |                                      |
 | Run.Workbook.kdb.q             |                                      |
 | Run.Workbook.kdb.py            |                                      |
 | Run.Workbook.kdb.sql           |                                      |
@@ -23,6 +24,7 @@
 | Run.Cell.kdb.q                 |                                      |
 | Run.Cell.kdb.py                |                                      |
 | Run.Cell.kdb.sql               |                                      |
+|                                |                                      |
 | Run.Workbook.kdb.quick.q       |                                      |
 | Run.Workbook.kdb.quick.py      |                                      |
 | Run.Workbook.kdb.quick.sql     |                                      |
@@ -32,6 +34,7 @@
 | Run.Cell.kdb.quick.q           |                                      |
 | Run.Cell.kdb.quick.py          |                                      |
 | Run.Cell.kdb.quick.sql         |                                      |
+|                                |                                      |
 | Run.Workbook.ie.q              |                                      |
 | Run.Workbook.ie.py             |                                      |
 | Run.Workbook.ie.sql            |                                      |
@@ -41,12 +44,14 @@
 | Run.Cell.ie.q                  |                                      |
 | Run.Cell.ie.py                 |                                      |
 | Run.Cell.ie.sql                |                                      |
-| Run.Workbook.dap.q             |                                      |
-| Run.Workbook.dap.py            |                                      |
-| Run.File.dap.q                 |                                      |
-| Run.File.dap.py                |                                      |
-| Run.Cell.dap.q                 |                                      |
-| Run.Cell.dap.py                |                                      |
+|                                |                                      |
+| Run.Workbook.ie.dap.q          |                                      |
+| Run.Workbook.ie.dap.py         |                                      |
+| Run.File.ie.dap.q              |                                      |
+| Run.File.ie.dap.py             |                                      |
+| Run.Cell.ie.dap.q              |                                      |
+| Run.Cell.ie.dap.py             |                                      |
+|                                |                                      |
 | Run.Datasource.api             |                                      |
 | Run.Datasource.q               |                                      |
 | Run.Datasource.sql             |                                      |
@@ -56,6 +61,7 @@
 | Populate.Datasource.q          |                                      |
 | Populate.Datasource.sql        |                                      |
 | Populate.Datasource.uda        |                                      |
+|                                |                                      |
 | Populate.Workbook.q            |                                      |
 | Populate.Workbook.py           |                                      |
 | Populate.Workbook.sql          |                                      |
@@ -66,11 +72,21 @@
 | Populate.Cell.py               |                                      |
 | Populate.Cell.sql              |                                      |
 |                                |                                      |
-| Feature.Use.Labels             |                                      |
-| Feature.Use.Debugger           |                                      |
-| Feature.Use.Install            |                                      |
-| Feature.Use.Install.workspace  |                                      |
-| Feature.Use.Graphics           |                                      |
+| Connection.Export.All          |                                      |
+| Connection.Export.Single       |                                      |
+| Connection.Import              |                                      |
+|                                |                                      |
+| Install.kdbx                   |                                      |
+| Install.kdbx.workspace         |                                      |
+| Labels.Add                     |                                      |
+| Labels.Used                    |                                      |
+| Debugger.Start                 |                                      |
+| Repl.Start                     |                                      |
+| Scratchpad.Reset               |                                      |
+| Graphics.Shown.kdb.q           |                                      |
+| Graphics.Shown.kdb.py          |                                      |
+| Graphics.Shown.ie.q            |                                      |
+| Graphics.Shown.ie.py           |                                      |
 |                                |                                      |
 | Help.Open.Documentation        | command kdb.help.openDocumentation   |
 | Help.Open.ReportBug            | command kdb.help.reportBug           |
