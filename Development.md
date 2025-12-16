@@ -22,7 +22,7 @@ git clone https://github.com/KxSystems/kx-vscode.git
 | `test`        | Perform [Unit Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/suite)|
 | `coverage`    | Produce coverage reports|
 | `ui-test`     | Perform [UI Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/ui)|
-| `q-test`     | Perform [q Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/q)|
+| `q-test`     | Perform [q Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/q/tests)|
 
 ## Debugging
 
@@ -41,7 +41,7 @@ Single test file can also be debugged by clicking run button from the editor too
 
 ## q Testing
 
-For q testing to work, a local PyKX enabled KDB+ 4.1 installation is needed and q executable should be in system path.
+For q testing to work, a local PyKX enabled `kdb+` installation is needed and `q` executable should be in system path.
 
 ## Restart Extension Host
 
