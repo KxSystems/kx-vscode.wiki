@@ -1,3 +1,85 @@
+## Proposed
+
+| Telemetry                      | Where                                |
+| :----------------------------- | :----------------------------------- |
+| Extension.Activated            | extension.activate                   |
+| Extension.CustomAuth.Activated | extension.activate                   |
+|                                |                                      |
+| Run.Workbook.repl.q            |                                      |
+| Run.Workbook.repl.py           |                                      |
+| Run.Workbook.repl.sql          |                                      |
+| Run.File.repl.q                |                                      |
+| Run.File.repl.py               |                                      |
+| Run.File.repl.sql              |                                      |
+| Run.Cell.repl.q                |                                      |
+| Run.Cell.repl.py               |                                      |
+| Run.Cell.repl.sql              |                                      |
+| Run.Workbook.kdb.q             |                                      |
+| Run.Workbook.kdb.py            |                                      |
+| Run.Workbook.kdb.sql           |                                      |
+| Run.File.kdb.q                 |                                      |
+| Run.File.kdb.py                |                                      |
+| Run.File.kdb.sql               |                                      |
+| Run.Cell.kdb.q                 |                                      |
+| Run.Cell.kdb.py                |                                      |
+| Run.Cell.kdb.sql               |                                      |
+| Run.Workbook.kdb.quick.q       |                                      |
+| Run.Workbook.kdb.quick.py      |                                      |
+| Run.Workbook.kdb.quick.sql     |                                      |
+| Run.File.kdb.quick.q           |                                      |
+| Run.File.kdb.quick.py          |                                      |
+| Run.File.kdb.quick.sql         |                                      |
+| Run.Cell.kdb.quick.q           |                                      |
+| Run.Cell.kdb.quick.py          |                                      |
+| Run.Cell.kdb.quick.sql         |                                      |
+| Run.Workbook.ie.q              |                                      |
+| Run.Workbook.ie.py             |                                      |
+| Run.Workbook.ie.sql            |                                      |
+| Run.File.ie.q                  |                                      |
+| Run.File.ie.py                 |                                      |
+| Run.File.ie.sql                |                                      |
+| Run.Cell.ie.q                  |                                      |
+| Run.Cell.ie.py                 |                                      |
+| Run.Cell.ie.sql                |                                      |
+| Run.Workbook.dap.q             |                                      |
+| Run.Workbook.dap.py            |                                      |
+| Run.File.dap.q                 |                                      |
+| Run.File.dap.py                |                                      |
+| Run.Cell.dap.q                 |                                      |
+| Run.Cell.dap.py                |                                      |
+| Run.Datasource.api             |                                      |
+| Run.Datasource.q               |                                      |
+| Run.Datasource.sql             |                                      |
+| Run.Datasource.uda             |                                      |
+|                                |                                      |
+| Populate.Datasource.api        |                                      |
+| Populate.Datasource.q          |                                      |
+| Populate.Datasource.sql        |                                      |
+| Populate.Datasource.uda        |                                      |
+| Populate.Workbook.q            |                                      |
+| Populate.Workbook.py           |                                      |
+| Populate.Workbook.sql          |                                      |
+| Populate.File.q                |                                      |
+| Populate.File.py               |                                      |
+| Populate.File.sql              |                                      |
+| Populate.Cell.q                |                                      |
+| Populate.Cell.py               |                                      |
+| Populate.Cell.sql              |                                      |
+|                                |                                      |
+| Feature.Use.Labels             |                                      |
+| Feature.Use.Debugger           |                                      |
+| Feature.Use.Install            |                                      |
+| Feature.Use.Install.workspace  |                                      |
+| Feature.Use.Graphics           |                                      |
+|                                |                                      |
+| Help.Open.Documentation        | command kdb.help.openDocumentation   |
+| Help.Open.ReportBug            | command kdb.help.reportBug           |
+| Help.Open.SuggestFeature       | command kdb.help.suggestFeature      |
+| Help.Open.Survey               | command kdb.help.provideFeedback     |
+| Help.Hide.Survey               | feedbackSurveyUtils.showSurveyDialog |
+
+## Existing
+
 | Telemetry                                    | Where                                            |
 | :------------------------------------------- | :----------------------------------------------- |
 | Extension.Activated                          | extension.activate                               |
