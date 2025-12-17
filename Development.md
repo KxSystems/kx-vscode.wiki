@@ -41,7 +41,7 @@ Single test file can also be debugged by clicking run button from the editor too
 
 ## q Testing
 
-For q testing to work, a local PyKX enabled `kdb+` installation is needed and `q` executable should be in system path.
+For q testing to work, a local PyKX enabled `kdb+` installation is needed and `q` executable should be in system path. Also [AxLibraries](https://code.kx.com/developer/getting-started/) should be installed.
 
 ## Restart Extension Host
 
