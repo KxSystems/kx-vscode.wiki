@@ -41,11 +41,26 @@ Single test file can also be debugged by clicking run button from the editor too
 
 ## q Testing
 
-For q testing to work, a local PyKX enabled `kdb+` installation is needed (instructions are [here](code.kx.com/pykx/pykx-under-q/intro.html)) and `q` executable should be in system path. Also [AxLibraries](https://code.kx.com/developer/getting-started/) should be installed.
+To run the tests locally, you need to
+1. Install Python version 3.12 installed, as the tests rely on an old version of pykx that doesn't support the latest Python
+```
+~/kx-vscode $ brew install python@3.12
+~/kx-vscode $ python3.12 -m venv venv
+~/kx-vscode $ source venv/bin/activate
+~/kx-vscode $ python3.12 -m venv venv
+```
 
-Tests can be run with `npm run q-test`.
+2. Install pykx. If you aren't running the right Python version, PyKX 2.5 won't be available. More detailed instructions are available [here](code.kx.com/pykx/pykx-under-q/intro.html))
+```
+~/kx-vscode $ zsh ./test/q/preTest.sh
+```
 
-To debug the tests, create a file with a username and password to secure the q process
+3. kdb+ installed, with the `q` executable in the system path
+4. [AxLibraries](https://code.kx.com/developer/getting-started/) should be installed, according to its readme.
+
+You can then run the tests with `npm run q-test`.
+
+To debug the tests, create a file with a username and password to secure the q process, then start a q process using that authentication.
 ```
 $ echo "myusername:mypassword" >> users.txt
 $ q -u users.txt -p 1234
@@ -56,7 +71,7 @@ q)\l qcumber.q
 q)\l test/q/main.q
 ```
 
-Then you can connect to the process on port 1234 and step through the tests
+You can now connect to the process on port 1234 and step through the tests
 
 ## Restart Extension Host
 
