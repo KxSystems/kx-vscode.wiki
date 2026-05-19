@@ -41,7 +41,22 @@ Single test file can also be debugged by clicking run button from the editor too
 
 ## q Testing
 
-For q testing to work, a local PyKX enabled `kdb+` installation is needed and `q` executable should be in system path. Also [AxLibraries](https://code.kx.com/developer/getting-started/) should be installed.
+For q testing to work, a local PyKX enabled `kdb+` installation is needed (instructions are [here](code.kx.com/pykx/pykx-under-q/intro.html)) and `q` executable should be in system path. Also [AxLibraries](https://code.kx.com/developer/getting-started/) should be installed.
+
+Tests can be run with `npm run q-test`.
+
+To debug the tests, create a file with a username and password to secure the q process
+```
+$ echo "myusername:mypassword" >> users.txt
+$ q -u users.txt -p 1234
+KDB-X 5.0 2026.01.22 Copyright (C) 1993-2026 Kx Systems
+l64/ 16()core 15644MB myusername hostname 127.0.1.1 EXPIRE 2027.01.13 email@example.com
+
+q)\l qcumber.q
+q)\l test/q/main.q
+```
+
+Then you can connect to the process on port 1234 and step through the tests
 
 ## Restart Extension Host
 
