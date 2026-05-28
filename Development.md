@@ -10,8 +10,11 @@ git clone https://github.com/KxSystems/kx-vscode.git
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 - [lit-plugin](https://marketplace.visualstudio.com/items?itemName=runem.lit-plugin)
 - [Debug Configuration Launcher](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-launcher)
+- [SonarQube](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode)
 
 ## Scripts
+
+Run these with `npm run scriptName`
 
 | Script        | Description                                 |
 | :------------ | :------------------------------------------ |
@@ -22,10 +25,15 @@ git clone https://github.com/KxSystems/kx-vscode.git
 | `test`        | Perform [Unit Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/suite)|
 | `coverage`    | Produce coverage reports|
 | `ui-test`     | Perform [UI Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/ui)|
-| `q-test`     | Perform [q Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/q/tests)|
+| `q-test`      | Perform [q Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/q/tests)|
+
+## Configuring SonarQube
+
+Once you've installed the [SonarQube Extension](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode), add the KX SonarQube server `https://sonarqube.dl.kx.com`, and it will lint as you type, so you don't need to wait for the github pipeline to discover issues.
+
+Ctrl + Shift + P -> "SonarQube: Analyze Current File with SonarQube" will give you a a detailed summary of any issues in a file.
 
 ## Debugging
-
 
 Extension [Unit Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/suite) can be debugged by selecting `Extension Tests` target from run and debug tab. 
 
