@@ -1,7 +1,8 @@
-## Clone Repo
+## Setup
 
 ```sh
 git clone https://github.com/KxSystems/kx-vscode.git
+npm install
 ```
 
 ## Recommended Extensions
@@ -34,6 +35,8 @@ Once you've installed the [SonarQube Extension](https://marketplace.visualstudio
 Ctrl + Shift + P -> "SonarQube: Analyze Current File with SonarQube" will give you a a detailed summary of any issues in a file.
 
 ## Debugging
+
+Pressing F5 with a file in the extension open will launch a VSCode instance running the extension built from source, with the debugger open in the original VSCode instance.
 
 Extension [Unit Tests](https://github.com/KxSystems/kx-vscode/tree/dev/test/suite) can be debugged by selecting `Extension Tests` target from run and debug tab. 
 
