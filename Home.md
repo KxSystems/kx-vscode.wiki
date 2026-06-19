@@ -9,6 +9,8 @@ Welcome to the kx-vscode developer wiki!
 
 ## Developer Notes
 
+The docs for the extension are in https://gitlab.com/kxdev/documentation/vscode-docs/
+
 - [Development](https://github.com/KxSystems/kx-vscode/wiki/Development)
 - [Log, Telemetry and User Notifications](https://github.com/KxSystems/kx-vscode/wiki/Log,-Telemetry-and-User-Notifications)
 - [Progress Notifications](https://github.com/KxSystems/kx-vscode/wiki/Progress-Notifications)
