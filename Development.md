@@ -95,3 +95,11 @@ List outdated dependencies:
 ```sh
 npm exec ncu
 ```
+
+## Releasing a new version
+
+Check out the branch to release, then run
+```
+git tag v1.2.3
+git push origin v1.2.3
+```
