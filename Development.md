@@ -98,7 +98,7 @@ npm exec ncu
 
 ## Releasing a new version
 
-Check out the branch to release, then run
+Check out the branch to release, update the version number in package.json, then run
 ```
 git tag v1.2.3
 git push origin v1.2.3
