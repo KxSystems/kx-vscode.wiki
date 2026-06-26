@@ -103,3 +103,4 @@ Check out the branch to release, update the version number in package.json, then
 git tag v1.2.3
 git push origin v1.2.3
 ```
+Then, in the [Actions](https://github.com/KxSystems/kx-vscode/actions) tab, open the pipeline that was just created, and give manual approval once the action reaches that point. It can take 10 minutes for the version number to be updated in the extension marketplace, even after it updates the timestamp to reflect the new release. 
