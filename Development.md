@@ -60,7 +60,7 @@ To run the tests locally, you need to
 ~/kx-vscode $ source venv/bin/activate
 ```
 
-2. Install pykx. If you aren't running the right Python version, PyKX 2.5 won't be available. More detailed instructions are available [here](code.kx.com/pykx/pykx-under-q/intro.html))
+2. Install pykx. If you aren't running the right Python version, PyKX 2.5 won't be available. More detailed instructions are available [here](https://code.kx.com/pykx/pykx-under-q/intro.html)
 ```
 ~/kx-vscode $ zsh ./test/q/preTest.sh
 ```
