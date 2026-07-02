@@ -58,7 +58,6 @@ To run the tests locally, you need to
 ~/kx-vscode $ brew install python@3.12
 ~/kx-vscode $ python3.12 -m venv venv
 ~/kx-vscode $ source venv/bin/activate
-~/kx-vscode $ python3.12 -m venv venv
 ```
 
 2. Install pykx. If you aren't running the right Python version, PyKX 2.5 won't be available. More detailed instructions are available [here](code.kx.com/pykx/pykx-under-q/intro.html))
