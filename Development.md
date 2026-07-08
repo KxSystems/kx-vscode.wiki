@@ -34,6 +34,8 @@ Once you've installed the [SonarQube Extension](https://marketplace.visualstudio
 
 Ctrl + Shift + P -> "SonarQube: Analyze Current File with SonarQube" will give you a a detailed summary of any issues in a file.
 
+SonarQube results can be viewed at https://sonarqube.dl.kx.com/dashboard?branch=dev&id=kxvscode
+
 ## Debugging
 
 Pressing F5 with a file in the extension open will launch a VSCode instance running the extension built from source, with the debugger open in the original VSCode instance.
